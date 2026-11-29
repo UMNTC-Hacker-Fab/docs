@@ -78,6 +78,7 @@
         { icon: "📈", title: "Gen Two Overview", path: "gen-two", dir: true },
         { icon: "🦾", title: "Wafer Arm", path:"gen-two/wafer-arm", dir: true},
         { icon: "⚡", title: "Dopant Synthesis", path: "gen-two/dopant-synthesis", dir: true},
+        { icon: "✒️", title: "Inkjet Microplotter", path: "gen-two/inkjet-microplotter", dir: true},
       ],
     },
     {
