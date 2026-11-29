@@ -6,11 +6,15 @@ I am building the Inkjet Microplotter and I am also the Gen 2 Fab lead.
 
 11/28/2026
 
-Everything components are soldered onto the PCB.
+Every components are soldered onto the PCB.
+![Completely soldered PCB](img/nov_28_pcb.png)
 
 Started initial testing using 2 power supplies and an oscilloscope.
-Running into issues of wave function not being consistent, I think it may have to do with power setting and 5V not reaching to dual buffer.
+![Initial Testing Setup](img/nov_28_testing.png)
 
+Running into issues of wave function not being consistent, I think it may have to do with power setting and 5V not reaching to dual buffer.
+![440kHz Oscilloscope Reading at TP1](img/nov_28_tp1_reading.png)
+![440kHz Oscilloscope Reading at TP3](img/nov_28_tp3_reading.png)
 
 ## Weekly Update #2 (11/25/2026)
 
