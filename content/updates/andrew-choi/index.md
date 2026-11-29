@@ -2,6 +2,16 @@
 
 I am building the Inkjet Microplotter and I am also the Gen 2 Fab lead.
 
+## Weekly Update #3 (11/28/2026)
+
+11/28/2026
+
+Everything components are soldered onto the PCB.
+
+Started initial testing using 2 power supplies and an oscilloscope.
+Running into issues of wave function not being consistent, I think it may have to do with power setting and 5V not reaching to dual buffer.
+
+
 ## Weekly Update #2 (11/25/2026)
 
 Camera parts came and the camera itself also came.
