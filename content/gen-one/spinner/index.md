@@ -7,28 +7,27 @@ The spinner will be used to coat 10 × 10 mm silicon chips with a thin, uniform 
 
 Updated 11/30/26.
 
-Parts are ordered and printing starts when funding arrives (**day F**). Funding: ECE Envision Fund application to be submitted this week (by 12/4).
+Parts ordered 11/30 (paid myself, no waiting for funding). **V1 target: this weekend, 12/6.**
 
-**Phase 1 (V1):** build, test, then push to its limit (10k RPM). **Worst-case deadline: 12/12**, same as the tube furnace. V1 is done by 12/12 if funding arrives by **12/2**; the 10k RPM limit test then finishes after 12/12.
+**Phase 1 (V1):** build, test, then push to its limit (10k RPM). **Worst-case deadline: 12/12**, same as the tube furnace.
 
 **Phase 2 (final version):** 10k RPM with an electrostatic chuck (no tape), done 3/6/27.
 
 | Date | Milestone |
 |---|---|
 | Done 11/30 | Firmware (ESP32-S3), not yet tested on hardware |
-| F | Order parts; print pocket test coupon |
-| F to F+3 | Print enclosure |
-| F+1 | Cut clear lid |
-| F+3 | Wire electronics (DigiKey parts arrive) |
-| F+4 to F+5 | Fit motor and chuck (motor, ESC, regulator arrive) |
-| F+6 | Bench speed test |
-| F+7 | Full assembly |
-| F+8 | PVA test coats |
-| **F+10** | **AZ P4210 coats, V1 done** |
-| F+11 to F+14 | **Limit test: 10k RPM** |
-| F+15 | Docs updated |
+| 11/30 | Order parts; print pocket test coupon |
+| 11/30–12/3 | Print enclosure |
+| 12/1 | Cut clear lid |
+| 12/2–12/3 | Wire electronics (DigiKey parts arrive) |
+| 12/3–12/4 | Fit motor and chuck (motor, ESC, regulator arrive) |
+| 12/4 | Bench speed test |
+| 12/5 | Full assembly; PVA test coats |
+| **12/6** | **AZ P4210 coats, V1 done** |
+| 12/7–12/10 | **Limit test: 10k RPM** |
+| 12/11 | Docs updated |
 
-**If a part is late:** anything not shipped within 7 days of ordering gets reordered from another US vendor.
+**If a part is late:** anything not shipped by 12/3 gets reordered from another US vendor; V1 still finishes by 12/12.
 
 ### Lead times (checked 11/16)
 
@@ -51,7 +50,7 @@ All Phase 1 parts are in stock and ship from the US, so everything should arrive
 | Ramp and stop | 1500 RPM/s ramp; open the lid at 6000 RPM | Ramp follows the recipe; motor stops, chip stays in place |
 | Coating | AZ P4210, 30 s at 1000, 2000, 4000, 6000 RPM, 3 chips each. Thickness by stylus profilometer at center and 2 mm from the edge | 4000 RPM within 20% of the datasheet curve; center vs. edge within 5%; 3 chips within 5% |
 
-### Phase 1 limit test: 10k RPM (F+11 to F+14)
+### Phase 1 limit test: 10k RPM (12/7–12/10)
 
 Same motor, ESC and enclosure; no new parts expected.
 
