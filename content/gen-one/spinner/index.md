@@ -7,7 +7,7 @@ The spinner will be used to coat 10 × 10 mm silicon chips with a thin, uniform 
 
 Updated 11/30/26.
 
-Parts are ordered and printing starts when funding arrives (**day F**). Funding requested from ECE Vision; not received yet.
+Parts are ordered and printing starts when funding arrives (**day F**). Funding: ECE Envision Fund application to be submitted this week (by 12/4).
 
 **Phase 1 (V1):** build, test, then push to its limit (10k RPM). **Worst-case deadline: 12/12**, same as the tube furnace. V1 is done by 12/12 if funding arrives by **12/2**; the 10k RPM limit test then finishes after 12/12.
 
