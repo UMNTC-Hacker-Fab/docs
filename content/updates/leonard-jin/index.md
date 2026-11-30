@@ -1,6 +1,28 @@
 # Leonard Jin
 
 I'm building the maskless lithography stepper. I'm also leading the gen one fab to design and assemble the machines by the end of Fall 2026 semester.
+
+## Weekly Update #4 (11/30/26)
+- Waterjetted the stepper base plate and tapped holes with 1/4"-20 threading. Screwed on the optical beams (1/4"-20 on bottom and #8-32 on top) and attached the top plate with #8-32 screws and washers. I borrowed the tap and oil from Gopher Motosports, thanks to Carson
+- Waterjetted the stepper projector-to-optics adapter plate. I tapped the 2.5mm holes with M3 threads and countersunk the 2.2mm M2 clearance holes for the screw heads of the black Anderson Lab screws
+- **UV LED PCB**: Soldered the UV LED PCB with Bear. We tested the LED to make sure they were working before soldering both on at once. We placed solder and flux on the copper pads, then used the hot plate to heat up the copper to melt the solder. We carefully placed the UV LED on the copper core while it was on the hot plate - this took us multiple tries before we placed the LEDs without shorting. After we were sure the LED's worked we soldered on the pins using the same approach
+- **3D printing**: I 3D printed all of the parts again. The 3d printed parts were cracking on the print lines when I tightened the screws. To fix this, I'm going to reprint some of the parts tilted at an angle in Prusaslicer so they won't easily crack.
+- **XYZ stage motion stability**: I tested the XYZ stage motors and micrometers. When the motors are rotating the micrometers they are causing the 3d printed mounts to wobble and rotate with the micrometers motion. This is probably because the mircometers are not securely attached to their mounts, after being hammered by the mallet some of the superglue might have worn off. I'm going to test it again with micrometers from the new stage or superglue the micrometer to their mounts.
+
+### Next
+**Stepper**
+- I need to calibrate and properly setup the frimware for the XYZ stage
+- Attach UV LED PCB to the projector and attach the projector to the optics
+- Setup and test projector and camera software
+- Reprint xyz stage y and z motor mounts
+- Complete the CAD for the V2 stepper frame
+**Microplotter**
+- Finish the CAD for the microplotter and send the BOM to be purchased by Prof. Cho
+**Fab**
+- Follow-up with Fab2
+- Do research on how to get gas cylinders for sputterer and other processes that require gasses
+- Send out recruitment announcement 
+
 ## Weekly Update #3 (11/23/26)
 Last week I was busy with exams so I didn't get much done.
 
