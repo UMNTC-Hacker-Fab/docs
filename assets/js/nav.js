@@ -62,6 +62,7 @@
             ]),
             m("📐", "Theory", "gen-one/sputterer/theory"),
             m("📰", "Blog", "gen-one/sputterer/blog", [
+              ["📝", "Weekly Update #3 (11/30/26)", "2026-11-30"],
               ["📝", "Weekly Update #2 (11/23/26)", "2026-11-23"],
               ["📝", "Weekly Update #1 (11/16/26)", "2026-11-16"],
             ]),
