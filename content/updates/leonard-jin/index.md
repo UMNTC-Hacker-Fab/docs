@@ -18,6 +18,8 @@ I'm building the maskless lithography stepper. I'm also leading the gen one fab 
 - Complete the CAD for the V2 stepper frame
 **Microplotter**
 - Finish the CAD for the microplotter and send the BOM to be purchased by Prof. Cho
+**Probe Station**
+- Acquire the components we need to setup the probe station
 **Fab**
 - Follow-up with Fab2
 - Do research on how to get gas cylinders for sputterer and other processes that require gasses
