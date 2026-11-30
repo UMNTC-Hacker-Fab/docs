@@ -5,17 +5,17 @@ The spinner will be used to coat 10 × 10 mm silicon chips with a thin, uniform 
 
 ## Timeline
 
-Updated 11/17/26.
+Updated 11/30/26.
 
-Parts are ordered and printing starts when sponsor funding arrives (**day F**). Firmware starts now since it costs nothing.
+Parts are ordered and printing starts when funding arrives (**day F**). Funding requested from ECE Vision; not received yet.
 
-**Phase 1 (V1):** build, test, then push to its limit (10k RPM). **Worst-case deadline: 12/12**, same as the tube furnace. To keep it, funding must arrive by **11/28**.
+**Phase 1 (V1):** build, test, then push to its limit (10k RPM). **Worst-case deadline: 12/12**, same as the tube furnace. V1 is done by 12/12 if funding arrives by **12/2**; the 10k RPM limit test then finishes after 12/12.
 
 **Phase 2 (final version):** 10k RPM with an electrostatic chuck (no tape), done 3/6/27.
 
 | Date | Milestone |
 |---|---|
-| 11/17 on | Firmware (ESP32-S3) |
+| Done 11/30 | Firmware (ESP32-S3), not yet tested on hardware |
 | F | Order parts; print pocket test coupon |
 | F to F+3 | Print enclosure |
 | F+1 | Cut clear lid |
@@ -27,8 +27,6 @@ Parts are ordered and printing starts when sponsor funding arrives (**day F**). 
 | **F+10** | **AZ P4210 coats, V1 done** |
 | F+11 to F+14 | **Limit test: 10k RPM** |
 | F+15 | Docs updated |
-
-Example: funding on 11/20 → V1 done 11/30, limit test done 12/4.
 
 **If a part is late:** anything not shipped within 7 days of ordering gets reordered from another US vendor.
 
