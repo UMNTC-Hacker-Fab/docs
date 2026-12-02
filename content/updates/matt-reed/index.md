@@ -2,6 +2,10 @@
 
 My name is Matt Reed and I am working on the dopant synthesis 
 
+## Weekly update #3 and #4 (12/8/26) (12/15/26)
+
+midterms and finals, so much of the work is on pause
+
 ## Weekly update #2 (12/1/26)
 
 I worked on updating the disposal requirements and started filling out the first prelab instructions 
