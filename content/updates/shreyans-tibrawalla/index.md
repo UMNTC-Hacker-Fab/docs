@@ -1,3 +1,4 @@
+# Week 1 updates
 This week I did a literature review on novolac resins for DNQ/novolac positive photoresists. 
 The goal was to figure out which synthesis variables actually control resist performance so we can plan our first in-house novolac batches. 
 The main takeaway is that three things matter most: molecular weight, the cresol isomer mix, and the low molecular weight fraction of the resin. 
