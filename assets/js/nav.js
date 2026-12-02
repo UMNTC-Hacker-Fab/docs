@@ -43,6 +43,7 @@
             { title: "Misha Mickevicius", path: "updates/misha-mickevicius", dir: true},
             { title: "Hadi Ahmad", path: "updates/hadi-ahmad", dir: true },
             { title: "Matt Reed", path: "updates/matt-reed", dir: true },
+            { title: "Shreyans Tibrawalla", path: "updates/shreyans-tibrawalla", dir: true },
           ],
         },
       ],
