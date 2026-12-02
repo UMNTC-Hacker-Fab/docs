@@ -4,7 +4,7 @@ I am leading the wafer robotic arm project.
 
 ## Weekly Update 2 (12/1/2026)
 - This week I started with ideation and rough CAD designs for the wafer arm
-Here is some insperation I found online: 
+- Here is some insperation I found online: 
 ![Insperation 1](img/Idea1.PNG)
 ![Insperation 2](img/Idea2.jpg)
 
