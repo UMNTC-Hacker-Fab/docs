@@ -1,6 +1,12 @@
 # Leonard Jin
 
 I'm building the maskless lithography stepper. I'm also leading the gen one fab to design and assemble the machines by the end of Fall 2026 semester.
+## Weekly Update #5 (12/7/26)
+Fully assembled the stepper this week and tested the projector and camera.
+
+Next:
+- Debug projector
+- XYZ stage firmware
 
 ## Weekly Update #4 (11/30/26)
 - Waterjetted the stepper base plate and tapped holes with 1/4"-20 threading. Screwed on the optical beams (1/4"-20 on bottom and #8-32 on top) and attached the top plate with #8-32 screws and washers. I borrowed the tap and oil from Gopher Motosports, thanks to Carson
