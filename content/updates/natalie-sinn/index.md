@@ -17,6 +17,18 @@
 
 <span style="color: #9944ff;">Website Developer:</span> Isaac Holmdahl
 
+## Weekly Update #3 (1, Dec. 2026)
+
+<span style="color: #dc143c;">Finance:</span> Nathan will change the address for the EIN, since it still hasn't arrived :( But hoping that once that's set up, our bank account can be set up as well! 
+
+<span style="color: #ff7f50;">Faculty and Sponsor Outreach:</span> Rhys has reached out to MKS Instruments and Kurt Lesker Company, and also found the SkyWater Technologies grant, which we might want to apply for!  
+
+<span style="color: #2277CC;">Events and Marketing:</span> I had lots of time over break to use my creative juices and was able to create a general flyer! There are some changes that need to be implemented, but the bulk of it is finished :) 
+!(img/gen_flyer_type1.png)  
+
+<span style="color: #9944ff;">Website Development:</span> Lots of ideas flowing, and I drew some thumbnails for possible website background graphics. 
+!(img/website_thumbnails_type1.png) 
+
 ## Weekly Update #2 (24, Nov. 2026)
 
 <span style="color: #dc143c;">Finance:</span> Still waiting for the EIN to get here, but have we mentioned we're fully incorporated?! The Google form to report spent funds, along with requesting funds, has been finalized! Now we just need people to start filling it out when they start buying things! 
