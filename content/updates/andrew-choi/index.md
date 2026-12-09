@@ -2,6 +2,13 @@
 
 I am building the Inkjet Microplotter and I am also the Gen 2 Fab lead.
 
+## Weekly Update #4 (12/08/2026)
+
+Finished verification and everything works! (update)
+12/08: it seems like we are running into a problem and I am trying to fix this and verify it again
+
+System integration with sotware.
+
 ## Weekly Update #3 (11/28/2026)
 
 11/28/2026
