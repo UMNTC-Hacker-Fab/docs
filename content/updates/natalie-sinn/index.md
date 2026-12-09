@@ -17,6 +17,10 @@
 
 <span style="color: #9944ff;">Website Developer:</span> Isaac Holmdahl
 
+## Weekly Update #4 (8, Dec. 2026)
+
+All of us are a little slowed down due to studying + final projects, but we'll have more updates to come! 
+
 ## Weekly Update #3 (1, Dec. 2026)
 
 <span style="color: #dc143c;">Finance:</span> Nathan will change the address for the EIN, since it still hasn't arrived :( But hoping that once that's set up, our bank account can be set up as well! 
